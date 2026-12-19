@@ -268,7 +268,7 @@ namespace BazaMySQL {
 			this->MinimumSize = System::Drawing::Size(600, 420);
 			this->Name = L"FormAktorzy";
 			this->StartPosition = System::Windows::Forms::FormStartPosition::CenterScreen;
-			this->Text = L"Aktorzy (sakila)";
+			this->Text = L"`";
 			this->Load += gcnew System::EventHandler(this, &FormAktorzy::FormAktorzy_Load);
 			(cli::safe_cast<System::ComponentModel::ISupportInitialize^>(this->grdAktorzy))->EndInit();
 			this->groupBox1->ResumeLayout(false);
